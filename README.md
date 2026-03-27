@@ -1,16 +1,24 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🎮 Game Library – React Project
 
-Currently, two official plugins are available:
+This project is a dynamic game library application built with React, designed to allow users to manage a personalized collection of games in a simple and intuitive way.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Users can easily add new games by providing a title and a cover image, creating a visually organized gallery. Each game is displayed as a card, making the interface clean and user-friendly. Additionally, games can be removed at any time, giving full control over the collection.
 
-## React Compiler
+The application leverages React’s component-based architecture to ensure scalability, reusability, and efficient state management. It demonstrates core front-end concepts such as handling user input, managing state, rendering dynamic lists, and updating the UI in real time.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This project was developed with a focus on usability and clean design, making it a solid example of a modern single-page application (SPA). It can also serve as a foundation for more advanced features such as persistence (local storage or APIs), editing entries, or user authentication.
 
-## Expanding the ESLint configuration
+🛠️ Technologies Used
+React
+JavaScript (ES6+)
+CSS
+✨ Features
+Add games with title and cover image
+Display games in a structured layout
+Remove games from the list
+Real-time UI updates
+📚 Purpose
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project was created to practice and demonstrate front-end development skills using React, focusing on component structure, state management, and interactive UI behavior.
